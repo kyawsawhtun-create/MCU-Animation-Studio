@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#080d1b" />
+  <title>MCU Animation Studio</title>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand"><span class="mark">MCU</span><div><b>ANIMATION STUDIO</b><small>3D CREATOR · MOBILE EDITION</small></div></div>
+      <button id="recordBtn" class="record">● Record</button>
+    </header>
+    <main>
+      <section class="viewport-wrap">
+        <div class="viewport-head"><span>SCENE VIEW</span><span id="sceneStatus">READY · 3D VIEWPORT</span></div>
+        <div id="viewport"></div>
+        <div class="view-hint">Drag to orbit · Pinch to zoom</div>
+      </section>
+      <section class="tools">
+        <div class="section-title">CREATE OBJECT</div>
+        <div class="tool-grid">
+          <button data-add="hero">＋ Hero</button>
+          <button data-add="cube">＋ Cube</button>
+          <button data-add="sphere">＋ Sphere</button>
+          <button data-add="lightning">＋ Energy</button>
+        </div>
+        <div class="section-title">ANIMATION TIMELINE</div>
+        <div class="timeline">
+          <div class="time-row"><span>00:00</span><span id="timeReadout">Frame 0 / 120</span><span>00:04</span></div>
+          <input id="timeline" type="range" min="0" max="120" value="0" />
+          <div class="timeline-actions">
+            <button id="playBtn" class="primary">▶ Play</button>
+            <button id="stopBtn">■ Stop</button>
+            <button id="keyBtn">◆ Add Key</button>
+          </div>
+        </div>
+        <div class="section-title">SCENE CONTROLS</div>
+        <div class="tool-grid two">
+          <button id="resetCamera">Reset Camera</button>
+          <button id="clearScene">Clear Scene</button>
+        </div>
+        <p class="note">Prototype build: 3D viewport, starter character, basic timeline playback and WebM recording. More advanced rigging, keyframe editing, VFX and MP4 export will be added in later versions.</p>
+      </section>
+    </main>
+    <footer>MCU · MYANMAR CREATIVE UNIVERSE <span>BUILD 0.1.0</span></footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
